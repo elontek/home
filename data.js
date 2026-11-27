@@ -620,6 +620,13 @@ const romData = {
   ],
   "Samsung S4 Mini 3G (serrano3gxx) (i9190)": [
     {
+      rom: "LineageOS 21",
+      android: "14",
+      date: "2026-11-11",
+      type: "UNOFFICIAL",
+      url: "https://github.com/eiarf/serrano3gxx-releases/releases/download/lineage-21.0-20261111/lineage-21.0-20261111-UNOFFICIAL-serrano3gxx.zip"
+    },
+    {
       rom: "TWRP",
       android: "3.7.0",
       date: "-",
@@ -995,9 +1002,9 @@ const romData = {
     {
       rom: "LineageOS 24.0",
       android: "17",
-      date: "2026-11-02",
+      date: "2026-11-26",
       type: "UNOFFICIAL",
-      url: "https://gofile.io/d/CosLCudL"
+      url: "https://github.com/ivanmeler/ota_provider/releases/download/herolte_lineage-24.0_1795697560/lineage-24.0-20261126-UNOFFICIAL-herolte.zip"
     },
     {
       rom: "TWRP",
@@ -1046,9 +1053,9 @@ const romData = {
     {
       rom: "LineageOS 24.0",
       android: "17",
-      date: "2026-11-02",
+      date: "2026-11-26",
       type: "UNOFFICIAL",
-      url: "https://gofile.io/d/oKi6uZfP"
+      url: "https://github.com/ivanmeler/ota_provider/releases/download/hero2lte_lineage-24.0_1795708731/lineage-24.0-20261126-UNOFFICIAL-hero2lte.zip"
     },
     {
       rom: "TWRP",
@@ -1603,7 +1610,7 @@ const romData = {
       android: "3.7.0_9.0",
       date: "-",
       type: "UNOFFICIAL",
-      url: "https://drive.google.com/file/d/1jDEV0Kvbhgph2HZYyHMJKpLtDitKbSIU/view?usp=drive_link"
+      url: "https://github.com/fakemanoan/TWRP-Releases/releases/download/TWRP_3.7.0-9-2/TWRP_3.7.0-9-2-fakeman_noblelte.tar"
     },
     
   ],
@@ -1622,13 +1629,6 @@ const romData = {
       date: "2024-06-20",
       type: "UNOFFICIAL",
       url: "https://github.com/ivanmeler/ota_provider/releases/download/gracerlte_lineage-21.0_1718921571/lineage-21.0-20240620-UNOFFICIAL-gracerlte.zip"
-    },
-    {
-      rom: "LineageOS 24.0",
-      android: "17",
-      date: "2026-11-02",
-      type: "UNOFFICIAL",
-      url: "https://gofile.io/d/oKi6uZfP"
     },
     {
       rom: "TWRP",
@@ -1652,13 +1652,6 @@ const romData = {
       date: "2024-06-20",
       type: "UNOFFICIAL",
       url: "https://github.com/ivanmeler/ota_provider/releases/download/gracerlte_lineage-21.0_1718921571/lineage-21.0-20240620-UNOFFICIAL-gracerlte.zip"
-    },
-    {
-      rom: "LineageOS 24.0",
-      android: "17",
-      date: "2026-11-02",
-      type: "UNOFFICIAL",
-      url: "https://gofile.io/d/oKi6uZfP"
     },
     {
       rom: "TWRP",
@@ -1782,7 +1775,7 @@ const romData = {
    "Samsung Galaxy Grand 2 SM-G7102 (ms013g)": [
     {
       rom: "LineageOS 17.1",
-      android: "7.1",
+      android: "10",
       date: "2025-05-10",
       type: "UNOFFICIAL",
       url: "https://drive.google.com/file/d/13uQjchKf4ixSumhTY2qd6A5xL99-dZ7q/view"
