@@ -2163,11 +2163,12 @@ const romData = {
   ],
     "Samsung Galaxy Tab 3 7.0 LTE (lt02ltespr)": [
     {
-      rom: "LineageOS 14.1",
-      android: "7.1.2",
-      date: "2019-02-03",
-      type: "OFFICIAL",
-      url: "https://b4.timschumi.net/lineage-archive/lineage-14.1-20190203-nightly-lt02ltespr-signed.zip"
+        rom: "LineageOS 16.0",
+        android: "9",
+        date: "2026-11-30",
+        type: "UNOFFICIAL",
+        url: "https://drive.google.com/file/d/1y0q-f8kBvr08S7KCYT5MBLEtF519NgSe/view",
+        ai_not: "Bilinen rom sorunları: Cihazı şarj sırasında gözetimsiz bırakmayın. Kamera kalitesi düşüktür. 1080p video oynatımı önerilmez. Işık sensörü ve USB Host çalışmamaktadır. Güvenlik kısıtlamaları gevşetilmiştir; önemli hesaplarınızı kullanmanız önerilmez. Google uygulamaları (GApps) isteğe bağlıdır ancak kaydırarak yazma özelliği çalışmayabilir ve performans düşüşü yaşanabilir."
     },
     {
       rom: "TWRP",
@@ -2228,7 +2229,7 @@ const romData = {
   ],
      "Samsung Tab E (T560)": [
     {
-      rom: "LineageOS 18.1",
+      rom: "LineageOS 18.1 Go",
       android: "11",
       date: "-",
       type: "UNOFFICIAL",
@@ -2263,7 +2264,7 @@ const romData = {
       url: "https://mega.nz/file/PkURmKzK#uN9Vtt-gLj30UrENhiIpl-MZ7Dcy6-fmtdk2mgs6QAc"
     },
      {
-      rom: "Touchwiz 6.0",
+      rom: "Touchwiz",
       android: "6.0",
       date: "-",
       type: "UNOFFICIAL",
@@ -2306,7 +2307,8 @@ const romData = {
       android: "3.7.0-11",
       date: "-",
       type: "UNOFFICIAL",
-      url: "https://app.mediafire.com/folder/ifgtd0ptfge22"
+      url: "https://app.mediafire.com/folder/ifgtd0ptfge22",
+      ai_not:"bootloaderi açıp twrpyi sonra vbmeta yı odinden flash etsin"
     }
     ],
      "Samsung Galaxy Alpha (slte)(Exynos)": [
@@ -2335,17 +2337,11 @@ const romData = {
     },
     {
       rom: "CWM",
-      android: "???",
-      date: "-",
-      type: "UNOFFICIAL (çalışmıyor olabilir!)",
-      url: "https://xdaforums.com/attachments/tass-recovery-cwm-tar.779527/"
-    },
-    {
-      rom: "CWM",
-      android: "???",
+      android: "6.0.4.5",
       date: "-",
       type: "(.zip) UNOFFICIAL",
-      url: "https://www.mediafire.com/file/6wrmodu45q83jns/tass-6.0.4.5.zip/file"
+      url: "https://www.mediafire.com/file/6wrmodu45q83jns/tass-6.0.4.5.zip/file",
+      ai_not:"özel recovery kurmadıysa bunu stock recovery den flash etsin"
     }
   ],
 
@@ -2506,7 +2502,8 @@ const romData = {
       android: "11",
       date: "-",
       type: "UNOFFICIAL",
-      url: "https://www.mediafire.com/file/yvv2d5mcvozjcxd/lineage-18.1-20260827-UNOFFICIAL-grandppltedx.zip/file"
+      url: "https://www.mediafire.com/file/yvv2d5mcvozjcxd/lineage-18.1-20260827-UNOFFICIAL-grandppltedx.zip/file",
+      ai_not:"unstable"
     },
     {
       rom: "Treble vendor-kernel-twrp",
@@ -2583,7 +2580,8 @@ const romData = {
       android: "3.6.1_9-0",
       date: "-",
       type: "OFFICIAL",
-      url: "https://www.mediafire.com/file/672oy2oq4o5ow9q/twrp-3.6.2_9-0-j7elte.img.tar/file"
+      url: "https://www.mediafire.com/file/672oy2oq4o5ow9q/twrp-3.6.2_9-0-j7elte.img.tar/file",
+      ai_not:"bootloader açmalı"
     }
   ],
   
@@ -2607,14 +2605,16 @@ const romData = {
       android: "3.7.0_9-0",
       date: "-",
       type: "UNOFFICIAL",
-      url: "https://www.mediafire.com/file/pnwc2ajnytwwsm6/twrp-3.7.0_9-0-j6primelte.img/file"
+      url: "https://www.mediafire.com/file/pnwc2ajnytwwsm6/twrp-3.7.0_9-0-j6primelte.img/file",
+      ai_not:"bootloader açmalı ve bu twrp imajını twrp 3.2 kurduktan sonra yüklemeli"
     },
     {
       rom: "TWRP",
       android: "3.2.3-1",
       date: "-",
       type: "UNOFFICIAL",
-      url: "https://www.mediafire.com/file/jag0qpric5lpsc2/twrp_3.2.3-1_J610_21230.tar/file"
+      url: "https://www.mediafire.com/file/jag0qpric5lpsc2/twrp_3.2.3-1_J610_21230.tar/file",
+      ai_not:"bootloader açmalı"
     }
   ],
    "Samsung J7 2016 (j7xelte) (Exynos)": [
@@ -2623,7 +2623,8 @@ const romData = {
       android: "3.7",
       date: "-",
       type: "OFFICIAL",
-      url: "https://eu.dl.twrp.me/j7xelte/twrp-3.2.1-0-j7xelte.img.tar.html"
+      url: "https://eu.dl.twrp.me/j7xelte/twrp-3.2.1-0-j7xelte.img.tar.html",
+      ai_not:"bootloader açmalı"
     },
     {
       rom: "LineageOS 15.1",
@@ -2660,35 +2661,40 @@ const romData = {
       android: "3.7.1",
       date: "2024-05-08",
       type: ".img (recovery update), UNOFFICIAL",
-      url: "https://www.mediafire.com/file/ijv5vkam65pvgxg/TWRP-3.7.1-on7xelte.img/file"
+      url: "https://www.mediafire.com/file/ijv5vkam65pvgxg/TWRP-3.7.1-on7xelte.img/file",
+      ai_not:"bootloader açmalı"
     },
     {
       rom: "TWRP",
       android: "3.7.0",
       date: "-",
       type: ".img (recovery update), UNOFFICIAL",
-      url: "https://drive.google.com/file/d/1PMTxt4niIyqYISXucG6lL36DcGkJrveP/view?usp=drive_link"
+      url: "https://drive.google.com/file/d/1PMTxt4niIyqYISXucG6lL36DcGkJrveP/view?usp=drive_link",
+      ai_not:"bootloader açmalı"
     },
     {
       rom: "TWRP",
       android: "3.6.0_9",
       date: "-",
       type: "(.tar) UNOFFICIAL",
-      url: "https://www.mediafire.com/file/atdhv4npw7jkgxk/twrp-3.6.0_9-on7xelte.tar/file"
+      url: "https://www.mediafire.com/file/atdhv4npw7jkgxk/twrp-3.6.0_9-on7xelte.tar/file",
+      ai_not:"bootloader açmalı"
     },
     {
       rom: "TWRP",
       android: "3.3.0",
       date: "-",
       type: ".tar (odin3) UNOFFICIAL",
-      url: "https://www.mediafire.com/file/2o4sstezla9vo0u/TWRP-3.3.0-Galaxy-J7-Prime.tar/file"
+      url: "https://www.mediafire.com/file/2o4sstezla9vo0u/TWRP-3.3.0-Galaxy-J7-Prime.tar/file",
+      ai_not:"bootloader açmalı"
     },
     {
       rom: "TWRP",
       android: "3.2.1",
       date: "-",
       type: ".tar (odin3) UNOFFICIAL",
-      url: "https://www.mediafire.com/file/1wu9j5febmb7dct/TWRP-3.2.1-For-Galaxy-J7-Prime.tar/file"
+      url: "https://www.mediafire.com/file/1wu9j5febmb7dct/TWRP-3.2.1-For-Galaxy-J7-Prime.tar/file",
+      ai_not:"bootloader açmalı"
     },
   ],
 
@@ -2699,6 +2705,13 @@ const romData = {
       date: "2016-06-03",
       type: "UNOFFICIAL",
       url: "https://www.mediafire.com/file/96zcqhh19swh74u/cm-12.1-20160603-UNOFFICIAL-kylepro.zip/file"
+    },
+    {
+      rom: "TWRP",
+      android: "3.5.0_9-0",
+      date: "-",
+      type: "UNOFFICIAL",
+      url: "https://dl.twrp.me/kylepro/twrp-3.5.0_9-0-kylepro.img.tar.html"
     },
   ],
   
@@ -2728,10 +2741,10 @@ const romData = {
     },
     {
       rom:"TWRP",
-      android:"3.x",
+      android:"3.7.0_9-0",
       date:"-",
       type:"UNOFFICIAL",
-      url:"https://app.mediafire.com/folder/fvkilxzvnoikb"
+      url:"https://www.mediafire.com/file/cnb3ohdzwc8jugy/twrp-3.7.0_9-0-a5ultexx.tar/file"
     }
   ],
     "Samsung A7 2016 (Exynos) (A710F)": [
@@ -2747,7 +2760,8 @@ const romData = {
       android:"3.5.2_9-0",
       date:"-",
       type:"OFFICIAL",
-      url:"https://eu.dl.twrp.me/a7xelte/twrp-3.5.2_9-0-a7xelte.img.tar.html"
+      url:"https://eu.dl.twrp.me/a7xelte/twrp-3.5.2_9-0-a7xelte.img.tar.html",
+      ai_not: "bootloader açmalı"
     }
   ],
    "Samsung A7 2017 (a7y17lte) (Exynos)": [
@@ -2770,7 +2784,8 @@ const romData = {
       android: "3.7.0_9-0",
       date: "-",
       type: "OFFICIAL",
-      url: "https://eu.dl.twrp.me/a7y17lte/twrp-3.7.0_9-0-a7y17lte.img.tar.html"
+      url: "https://eu.dl.twrp.me/a7y17lte/twrp-3.7.0_9-0-a7y17lte.img.tar.html",
+      ai_not: "bootloader açmalı"
     }
   ],
     "Samsung A50": [
@@ -2786,7 +2801,8 @@ const romData = {
       android:"3.7.0_11-0",
       date:"-",
       type:"OFFICIAL",
-      url:"https://dl.twrp.me/a505f/twrp-3.7.0_11-0-a505f.img.tar.html"
+      url:"https://dl.twrp.me/a505f/twrp-3.7.0_11-0-a505f.img.tar.html",
+      ai_not: "bootloader açmalı"
     }
   ],
    "Samsung Galaxy A21s (a21s)": [
@@ -2795,7 +2811,8 @@ const romData = {
       android: "-",
       date: "-",
       type: "UNOFFICIAL",
-      url: "https://www.mediafire.com/file/blwjqeukiyptri5/TWRPV2.tar/file"
+      url: "https://www.mediafire.com/file/blwjqeukiyptri5/TWRPV2.tar/file",
+      ai_not: "bootloader açmalı"
     },
      {
       rom: "LineageOS 24.0",
@@ -2841,13 +2858,14 @@ const romData = {
       url: "https://drive.usercontent.google.com/download?id=16aSDWscpGKh7jCgljtpoks2-I6I7MBRg&export=download&authuser=0"
     }
   ],
-  "Huawei P8 Lite 2015": [
+  "Huawei P8 Lite 2015 (alice)": [
     {
       rom: "LineageOS 15.1",
       android: "8.1",
       date: "-",
       type: "UNOFFICIAL",
-      url: "https://androidfilehost.com/?fid=14943124697586351761"
+      url: "https://androidfilehost.com/?fid=14943124697586351761",
+      ai_not: "bootloaderi açabilirse twrp bul ve ona ver."
     }
   ],
   "LG G2 (D802)": [
@@ -2885,12 +2903,12 @@ const romData = {
      {
       rom: "LineageOS 15.1",
       android: "8.1",
-      date: "",
+      date: "2019-02-21",
       type: "OFFICIAL",
       url: "https://b4.timschumi.net/lineage-archive/lineage-15.1-20190221-nightly-d802-signed.zip"
     },
     {
-      rom: "LineageOS 16",
+      rom: "LineageOS 16.0",
       android: "9",
       date: "2020-03-25",
       type: "OFFICIAL",
