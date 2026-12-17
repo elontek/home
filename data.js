@@ -113,9 +113,9 @@ const romData = {
       rom: "CyanogenMod 11",
       android: "4.4.4",
       date: "-",
-      type: "-",
+      type: "UNOFFICIAL",
       url: "https://www.mediafire.com/file/27s35kvajk7vloj/cm-11-20160705-UNOFFICIAL-galaxysl.zip/file",
-      ai_not: "Lag sorunu var"
+      ai_not: "Lag sorunu var."
     },
     {
       rom: "LineageOS",
@@ -230,8 +230,8 @@ const romData = {
       android: "17",
       date: "2026-12-09",
       type: "UNOFFICIAL",
-      url: "https://github.com/rINanDO/galaxys2-patches/releases/download/lineage-24.0-20261209/lineage-24.0-20261209-UNOFFICIAL-i9100.zip",
-      ai_not: "Sık güncellenen bir ROM'dur. Kullanıcıya https://github.com/rINanDO/galaxys2-patches/releases/ adresinden daha yeni sürüm olup olmadığına bakmasını söyle."
+      url: "https://github.com/rINanDO/galaxys2-patches/releases/download/lineage-24.0-20261214/lineage-24.0-20261214-UNOFFICIAL-i9100.zip",
+      ai_not: "Sık güncellenen bir ROM'dur. https://github.com/rINanDO/galaxys2-patches/releases/ bu linkte yeni buildler olabilir."
       
     },
     {
@@ -366,7 +366,6 @@ const romData = {
       url: "https://drive.google.com/file/d/1L8bh2tFpVGFa-zjxLjsBKQJIL8wmlVtS/view",
       ai_not: "stabil değil!"
     },
-    
     {
       rom: "LineageOS 17.1",
       android: "10",
@@ -382,13 +381,12 @@ const romData = {
       type: "UNOFFICIAL",
       url: "https://drive.google.com/file/d/1o3PZ1di9mCd0kK44bwPEpOBPAtWtJp1Q/view"
     },
-
     {
       rom: "LineageOS 20",
       android: "13",
-      date: "2023-03-06",
+      date: "2023-10-23",
       type: "UNOFFICIAL",
-      url: "https://www.mediafire.com/file/s4jmnv4j3p9qmrm/20.0-20230306-HTML6405-i9300.zip/file"
+      url: "https://ota.html6405.com/i9300/LOS20/20.0-20231023-HTML6405-i9300.zip"
     },
     {
       rom: "LineageOS 21",
@@ -412,13 +410,6 @@ const romData = {
       rom: "LineageOS 20",
       android: "13",
       date: "2023-10-23",
-      type: "s3ve3gjv",
-      url: "https://ota.html6405.com/s3ve3gjv/LOS20/20.0-20231023-HTML6405-s3ve3gjv.zip"
-    },
-    {
-      rom: "LineageOS 20",
-      android: "13",
-      date: "2023-10-23",
       type: "s3ve3gds",
       url: "https://ota.html6405.com/s3ve3gds/LOS20/20.0-20231023-HTML6405-s3ve3gds.zip"
     },
@@ -438,7 +429,7 @@ const romData = {
       date: "-",
       type: "UNOFFICIAL",
       url:  "https://app.mediafire.com/folder/fxstqew10pcx2",
-      ai_not: "kullanıcıya bu linkten twrp 2.8.7.0 öner."
+      ai_not: "TWRP 2.8.7.0 stabildir."
     },
     {
       rom: "CyanogenMod 10",
@@ -482,7 +473,7 @@ const romData = {
       date: "2016-10-03",
       type: "UNOFFICIAL",
       url: "https://drive.google.com/file/d/1zFjI5RY3J9_AUrvtCWGwbJYbg0dlCie1/view",
-      ai_not: "kullanıcı bu romu isterse cyanogenmod 12.1 in daha iyi olduğunu belirt."
+      ai_not: "Cyanogenmod 12.1 daha iyi."
     },
     {
       rom: "CyanogenMod 12.1",
@@ -510,7 +501,7 @@ const romData = {
       rom: "LineageOS 15.1",
       android: "8.1",
       date: "2026-09-01",
-      type: "UNOFFICIAL (newest bug fixed build)",
+      type: "UNOFFICIAL",
       url: "https://www.mediafire.com/file/ohhkb7qwkseuhgh/lineage-15.1-20260901-UNOFFICIAL-golden.zip/file"
     },
     {
@@ -554,7 +545,8 @@ const romData = {
       android: "10",
       date: "2026-03-31",
       type: "UNOFFICIAL",
-      url: "https://mega.nz/file/rZsUSYhB#iubhoHn6uV6SDl3aNOnZleY7af6Vg8PeZWVHekmjV5U"
+      url: "https://mega.nz/file/rZsUSYhB#iubhoHn6uV6SDl3aNOnZleY7af6Vg8PeZWVHekmjV5U",
+      ai_not: "en güncel olanı şeç"
     },
     {
       rom: "LineageOS 16",
@@ -577,13 +569,6 @@ const romData = {
       date: "2022-04-05",
       type: "UNOFFICIAL",
       url: "https://drive.google.com/file/d/1UCDgHIz6QMiaSLlayzCXS-9NaVVZ3Va5/view"
-    },
-    {
-      rom: "TWRP",
-      android: "3.2.1",
-      date: "2017-12-12",
-      type: "UNOFFICIAL",
-      url: "https://www.mediafire.com/file/kttagapqkpvtgmh/twrp-ja3gxx-3.2.1-0-12.12.2017.img/file"
     },
     {
       rom: "TWRP",
@@ -1041,18 +1026,11 @@ const romData = {
       url: "https://www.mediafire.com/file/x5qxzk2gbjdypb7/lineage-22.2-20260508-UNOFFICIAL-herolte.zip/file"
     },
     {
-      rom: "LineageOS 23.2",
-      android: "16",
-      date: "2026-07-14",
-      type: "UNOFFICIAL",
-      url: "https://github.com/flo2theO/Samsung-Galaxy-S7-Lineageos/releases/download/Lineageos-23-14-7-2026/lineage-23.2-20260714-UNIFFICIAL-herolte.zip"
-    },
-    {
       rom: "LineageOS 24.0",
       android: "17",
-      date: "2026-11-26",
+      date: "2026-12-14",
       type: "UNOFFICIAL",
-      url: "https://github.com/ivanmeler/ota_provider/releases/download/herolte_lineage-24.0_1795697560/lineage-24.0-20261126-UNOFFICIAL-herolte.zip",
+      url: "https://github.com/ivanmeler/ota_provider/releases/download/herolte_lineage-24.0_1797277152/lineage-24.0-20261214-UNOFFICIAL-herolte.zip",
       ai_not: "herolte lineageos 24 için gerekli recovery.img buradadır twrp den bu imajın kurulması gerekiyor: https://drive.google.com/file/d/1qxXkXh78hFecoCBa57OpL8NFV_FmThNr/view?usp=drive_link"
     },
     {
@@ -1103,9 +1081,9 @@ const romData = {
     {
       rom: "LineageOS 24.0",
       android: "17",
-      date: "2026-11-26",
+      date: "2026-12-14",
       type: "UNOFFICIAL",
-      url: "https://github.com/ivanmeler/ota_provider/releases/download/hero2lte_lineage-24.0_1795708731/lineage-24.0-20261126-UNOFFICIAL-hero2lte.zip"
+      url: "https://github.com/ivanmeler/ota_provider/releases/download/hero2lte_lineage-24.0_1797275361/lineage-24.0-20261214-UNOFFICIAL-hero2lte.zip"
     },
     {
       rom: "TWRP",
@@ -1316,26 +1294,18 @@ const romData = {
     {
       rom: "LineageOS 24.0",
       android: "17",
-      date: "2026-12-07",
+      date: "2026-12-14",
       type: "OFFICIAL",
-      url: "https://mirrorbits.lineageos.org/full/r8s/20261207/lineage-24.0-20261207-nightly-r8s-signed.zip"
-    },
-     {
-      rom: "TWRP",
-      android: "3.7.1_12-3",
-      date: "2024-10-23",
-      type: "OFFICIAL (LineageOS Recovery önerilir!)",
-      url: "https://dl.twrp.me/r8q/twrp-3.7.1_12-3-r8q.img.tar.html",
-      ai_not: "LineageOS Recovery önerilir!"
+      url: "https://mirrorbits.lineageos.org/full/r8s/20261214/lineage-24.0-20261214-nightly-r8s-signed.zip"
     },
   ],
    "Samsung S20FE (r8q) (Snapdragon)": [
     {
-      rom: "LineageOS 23",
-      android: "16",
-      date: "2025-12-29",
+      rom: "LineageOS 24.0",
+      android: "17",
+      date: "2026-12-12",
       type: "OFFICIAL",
-      url: "https://b4.timschumi.net/lineage-archive/lineage-23.0-20251229-nightly-r8q-signed.zip"
+      url: "https://mirrorbits.lineageos.org/full/r8q/20261212/lineage-24.0-20261212-nightly-r8q-signed.zip"
     },
      {
       rom: "TWRP",
@@ -1388,9 +1358,23 @@ const romData = {
     {
       rom: "LineageOS 20",
       android: "13",
-      date: "2023-01-26",
+      date: "2023-10-25",
       type: "UNOFFICIAL",
-      url: "https://www.mediafire.com/file/giq03jgpwfnkphe/20.0-20230126-HTML6405-n7100.zip/file"
+      url: "https://ota.html6405.com/n7100/LOS20/20.0-20231025-HTML6405-n7100.zip"
+    },
+    {
+      rom: "LineageOS 21",
+      android: "14",
+      date: "-",
+      type: "UNOFFICIAL",
+      url: "https://ota.html6405.com/n7100/LOS21/21.0-20241029-HTML6405-n7100.zip"
+    },
+    {
+      rom: "LineageOS 24.0",
+      android: "17",
+      date: "2026-11-04",
+      type: "UNOFFICIAL",
+      url: "https://github.com/schlosserleo/n7100-los24/releases/download/lineage-24.0-20261104/lineage-24.0-20261104-UNOFFICIAL-n7100.zip"
     },
     {
       rom: "TWRP",
@@ -1411,9 +1395,9 @@ const romData = {
     {
       rom: "LineageOS 23.2",
       android: "16",
-      date: "2026-12-09",
+      date: "2026-12-16",
       type: "UNOFFICIAL",
-      url: "https://github.com/SpinStudios77/android_device_samsung_hlte/releases/download/lineage-23.2-beta1/lineage-23.2-20261209-UNOFFICIAL-hlte.zip"
+      url: "https://github.com/SpinStudios77/android_device_samsung_hlte/releases/download/lineage-23.2-beta3/lineage-23.2-20261216-UNOFFICIAL-hlte.zip"
     },
     {
       rom: "TWRP",
@@ -1442,21 +1426,21 @@ const romData = {
     },
     {
       rom: "Ultralite stock",
-      android: "5",
+      android: "4.4.2",
       date: "-",
       type: "UNOFFICIAL",
       url: "https://www.mediafire.com/file/oia3x4i6qcatvrn/AlBa_n900_XXUENI1_UltraLite_Odex.zip/file"
     },
     {
       rom: "MagMa (touchwiz port)",
-      android: "6",
+      android: "6.0",
       date: "-",
       type: "UNOFFICIAL",
       url: "https://www.mediafire.com/file/a9a0n50yepw3e2v/MagMa_NX_VX1_XDA_N900.zip/file"
     },
     {
       rom: "CyanogenMod 13",
-      android: "6",
+      android: "6.0",
       date: "2016-11-25",
       type: "UNOFFICIAL",
       url: "https://androidfilehost.com/?fid=601275311581037380"
@@ -1497,7 +1481,6 @@ const romData = {
       date: "2026-09-30",
       type: "UNOFFICIAL",
       url: "https://github.com/couths/ota_provider/releases/download/lineage-18.1-20260930-UNOFFICIAL-ha3g/lineage-18.1-20260930-UNOFFICIAL-ha3g.zip"
-      
     },
     {
       rom: "CrDroid 7.60",
@@ -1523,7 +1506,7 @@ const romData = {
     {
       rom: "TWRP",
       android: "3.7.0_9",
-      date: "2022",
+      date: "-",
       type: "OFFICIAL",
       url: "https://e.pcloud.link/publink/show?code=XZzX1NZzGHvgWCXU3FNYqIe9NIG4Yk1isf7"
     }
@@ -1629,11 +1612,11 @@ const romData = {
       url:"https://www.mediafire.com/file/594ls0mcquqtllz/lineage-16.0-20201101-UNOFFICIAL-trelteskt.zip/file"
     },
     {
-      rom:"LineageOS 17.1",
-      android:"10",
-      date:"",
-      type:"UNOFFICIAL",
-      url:"https://www.mediafire.com/file/zd7sl5eo09b4fio/lineage-17.1-20210630-UNOFFICIAL-trelteskt.zip/file"
+      rom: "LineageOS 17.1",
+      android: "10",
+      date: "-",
+      type: "UNOFFICIAL",
+      url: "https://www.mediafire.com/file/zd7sl5eo09b4fio/lineage-17.1-20210630-UNOFFICIAL-trelteskt.zip/file"
     },
     {
       rom: "LineageOS 19.1",
@@ -1655,7 +1638,7 @@ const romData = {
     {
       rom: "Evolution X",
       android: "10",
-      date: "",
+      date: "-",
       type: "UNOFFICIAL",
       url: "https://androidfilehost.com/?fid=4349826312261827185"
     },
@@ -2137,29 +2120,57 @@ const romData = {
     },
   ],
   
-   "Samsung Note 10.1 (N8000,N8010,N8020)": [
+   "Samsung Note 10.1 (Exynos)": [
 
     {
       rom: "LineageOS 21",
       android: "14",
       date: "2024-06-20",
-      type: "N8000 için",
+      type: "N8000",
       url: "https://ota.html6405.com/n8000/LOS21/21.0-20240620-HTML6405-n8000.zip"
+    },
+    {
+      rom: "TWRP",
+      android: "3.7.0_9-0",
+      date: "-",
+      type: "N8000",
+      url: "https://dl.twrp.me/n8000/twrp-3.7.0_9-0-n8000.img.tar.html"
     },
     {
       rom: "LineageOS 21",
       android: "14",
-      date: "2024-06-20",
-      type: "N8010 için",
-      url: "https://ota.html6405.com/n8010/LOS21/21.0-20240620-HTML6405-n8010.zip"
+      date: "2026-12-02",
+      type: "N8010",
+      url: "https://github.com/html6405/android_device_samsung_n8010/releases/download/lineage-21.0-20261202/21.0-20261202-HTML6405-n8010.zip"
+    },
+    {
+      rom: "LineageOS 23.2",
+      android: "16",
+      date: "2026-12-08",
+      type: "N8010",
+      url: "https://github.com/html6405/android_device_samsung_n8010/releases/download/lineage-23.2-20261208/lineage-23.2-20261208-HTML6405-n8010.zip"
+    },
+    {
+      rom: "TWRP",
+      android: "3.7.0_9-0",
+      date: "-",
+      type: "N8010",
+      url: "https://dl.twrp.me/n8010/twrp-3.7.0_9-0-n8010.img.tar.html"
     },
     {
       rom: "LineageOS 21",
       android: "14",
       date: "2024-07-21",
-      type: "N8020 için",
+      type: "N8020",
       url: "https://ota.html6405.com/n8020/LOS21/21.0-20240721-HTML6405-n8020.zip"
-    }
+    },
+    {
+      rom: "TWRP",
+      android: "3.7.0_9-0",
+      date: "-",
+      type: "N8020",
+      url: "https://dl.twrp.me/n8020/twrp-3.7.0_9-0-n8020.img.tar.html"
+    },
   ],
     "Samsung Galaxy Tab 3 7.0 LTE (lt02ltespr)": [
     {
@@ -2732,6 +2743,34 @@ const romData = {
     }
   ],
    "Samsung A5 (a5lte) (A500F)": [
+     {
+      rom: "LineageOS 14.1",
+      android: "7.1",
+      date: "-",
+      type: "UNOFFICIAL",
+      url: "https://github.com/DeadSquirrel01/sailfishos-a5ultexx-releases/releases/download/20190707/lineage-14.1-20190708-UNOFFICIAL-a5ultexx.zip"
+    },
+    {
+      rom: "LineageOS 15.1",
+      android: "8.1",
+      date: "-",
+      type: "UNOFFICIAL",
+      url: "https://github.com/DeadSquirrel01/lineage-15_a5_releases/releases/download/20180210/lineage-15.1-20180210-UNOFFICIAL-a5ultexx.zip"
+    },
+    {
+      rom: "LineageOS 16.0",
+      android: "9",
+      date: "-",
+      type: "UNOFFICIAL",
+      url: "https://github.com/DeadSquirrel01/lineage-16_a5_releases/releases/download/20190427/lineage-16.0-20190427-UNOFFICIAL-a5.zip"
+    },
+    {
+      rom: "LineageOS 17.0",
+      android: "10",
+      date: "-",
+      type: "UNOFFICIAL",
+      url: "https://github.com/DeadSquirrel01/lineage-17_a5_releases/releases/download/20191005/lineage-17.0-20191005-UNOFFICIAL-a5.zip"
+    },
     {
       rom: "LineageOS 18.1",
       android: "11",
@@ -2819,7 +2858,7 @@ const romData = {
       android: "17",
       date: "-",
       type: "OFFICIAL",
-      url: "https://mirrorbits.lineageos.org/full/a21s/20261208/lineage-24.0-20261208-nightly-a21s-signed.zip"
+      url: "https://mirrorbits.lineageos.org/full/a21s/20261215/lineage-24.0-20261215-nightly-a21s-signed.zip"
     },
   ],
 
@@ -2838,7 +2877,7 @@ const romData = {
       android: "11",
       date: "2022-10-21",
       type: "UNOFFICIAL",
-      url: "https://androidfilehost.com/?fid=14871746926876839216"
+      url: "https://androidfilehost.com/?fid=14871746926876839216",
     }
   ],
    "GM 5 Plus (shamrock)": [
@@ -2865,7 +2904,7 @@ const romData = {
       date: "-",
       type: "UNOFFICIAL",
       url: "https://androidfilehost.com/?fid=14943124697586351761",
-      ai_not: "bootloaderi açabilirse twrp bul ve ona ver."
+      ai_not: "bootloaderi açabilirse twrp bul."
     }
   ],
   "LG G2 (D802)": [
@@ -2875,7 +2914,7 @@ const romData = {
       date: "—",
       type: "Bootstack",
       url: "https://drive.google.com/file/d/1w2skZG1gp-OrVnc3BXYxsOt6ajZ-DZWF/view",
-      ai_not: "rom siyah ekranda kalırsa bunu flash etsin"
+      ai_not: "rom siyah ekranda kalırsa bunu flash et"
     },
     {
       rom: "TWRP",
@@ -2883,7 +2922,7 @@ const romData = {
       date: "—",
       type: "UNOFFICIAL recovery update (.zip)",
       url: "https://www.mediafire.com/file/jj31wurqph4m9y5/twrp-3.3.1-0-d802-bump-blastagator-signed.zip/file",
-      ai_not: "Android 5.0.2 de root ile recovery kurmalı internetten araştır. Kitkatta ve JellyBean de olmaz! (iRoot + AutoRec d802 apk)"
+      ai_not: "Android 5.0.2 de root ile recovery kurmalı, internetten araştır. Kitkatta ve JellyBean de olmaz! (iRoot + AutoRec d802 apk)"
     },
     {
       rom: "Cyanogenmod 10.3",
@@ -2966,7 +3005,7 @@ const romData = {
       date: "-",
       type: "OFFICIAL",
       url: "https://www.mediafire.com/file/993srzz5y3535n0/twrp-3.7.0_9-0-d855.img/file",
-      ai_not: "android 5 e downgrade edip root ile recovery kurmalı internetten araştır (iRoot + AutoRec d855 apk)"
+      ai_not: "android 5 e downgrade edip root ile recovery kurmalı, internetten araştır (iRoot + AutoRec d855 apk)"
     },
   ],
 
@@ -2985,14 +3024,14 @@ const romData = {
       rom: "Android Ice Cold Project",
       android: "13",
       date: "-",
-      type: "(UNOFFICIAL) USU OLANLARI KULLANIN!!!!!",
+      type: "(UNOFFICIAL) USU OLANLARI KULLANIN!!!",
       url: "https://mega.nz/folder/gA9QUbSB#c-tspDgDeEjUOruCHGCM3g",
     },
     {
       rom: "CrDroid",
       android: "11",
       date: "-",
-      type: "(UNOFFICIAL) USU OLANLARI KULLANIN!!!!!",
+      type: "(UNOFFICIAL) USU OLANLARI KULLANIN!!!",
       url: "https://mega.nz/folder/pNsyETaL#-prGuWKtzK1dagpc6P9FhQ",
     },
      {
@@ -3127,11 +3166,11 @@ const romData = {
   ],
    "POCO F5 (marble)": [
     {
-      rom: "Evolution X 12.3",
+      rom: "Evolution X 12.5",
       android: "17",
-      date: "2026-10-24",
+      date: "2026-12-17",
       type: "OFFICIAL",
-      url: "https://cdn.evolution-x.org/marble/17/EvolutionX-17.0-20261024-marble-12.3-Official.zip/download",
+      url: "https://cdn.evolution-x.org/marble/17/EvolutionX-17.0-20261217-marble-12.5-Official.zip",
     },
 
     {
@@ -3148,21 +3187,24 @@ const romData = {
       android: "3.6.2_12-0",
       date: "-",
       type: "UNOFFICIAL",
-      url: "https://sourceforge.net/projects/yoshino/files/poplar/twrp/twrp-3.6.2_12-0-20221002-poplar.img/download"
+      url: "https://sourceforge.net/projects/yoshino/files/poplar/twrp/twrp-3.6.2_12-0-20221002-poplar.img/download",
+      ai_not: "bootloader açık olmalı"
     },
     {
       rom: "LineageOS 20",
       android: "13",
       date: "-",
       type: "UNOFFICIAL",
-      url: "https://sourceforge.net/projects/yoshino/files/poplar/lineage-20.0/lineage-20.0-20231227-UNOFFICIAL-1.5-poplar.zip/download"
+      url: "https://sourceforge.net/projects/yoshino/files/poplar/lineage-20.0/lineage-20.0-20231227-UNOFFICIAL-1.5-poplar.zip/download",
+      ai_not: "bootloader açık olmalı"
     },
     {
       rom: "LineageOS 21",
       android: "14",
       date: "-",
       type: "UNOFFICIAL",
-      url: "https://sourceforge.net/projects/yoshino/files/poplar/lineage-21.0/lineage-21.0-20240615-UNOFFICIAL-1.1-poplar.zip/download"
+      url: "https://sourceforge.net/projects/yoshino/files/poplar/lineage-21.0/lineage-21.0-20240615-UNOFFICIAL-1.1-poplar.zip/download",
+      ai_not: "bootloader açık olmalı"
     }
   ],
    "Sony Xperia Z2 Tablet (castor)": [
@@ -3171,14 +3213,16 @@ const romData = {
       android: "3.4.0",
       date: "-",
       type: "UNOFFICIAL",
-      url: "https://www.mediafire.com/file/pa3qzsezuosco60/castor.img/file"
+      url: "https://www.mediafire.com/file/pa3qzsezuosco60/castor.img/file",
+      ai_not: "bootloader açık olmalı"
     },
     {
       rom: "LineageOS 18.1",
       android: "11",
       date: "-",
       type: "OFFICIAL",
-      url: "https://b4.timschumi.net/lineage-archive/lineage-18.1-20240306-nightly-castor-signed.zip"
+      url: "https://b4.timschumi.net/lineage-archive/lineage-18.1-20240306-nightly-castor-signed.zip",
+      ai_not: "bootloader açık olmalı"
     },
   ],
 
@@ -3231,7 +3275,8 @@ const romData = {
       android: "3.2",
       date: "-",
       type: "UNOFFICIAL",
-      url: "https://www.mediafire.com/file/fho2e9yb3wmby13/twrp-sirius.rar/file"
+      url: "https://www.mediafire.com/file/fho2e9yb3wmby13/twrp-sirius.rar/file",
+      ai_not: "bootloader açık olmalı"
     },
   ],
     "Sony Xperia M2 (eagle)": [
@@ -3484,30 +3529,25 @@ const romData = {
       date: "-",
       type: "UNOFFICIAL",
       url: "https://www.mediafire.com/file/ak1ruh301z8r1xv/TWRP_ZTE.zip/file",
-      ai_not: "zipin içindeki imajı adb reboot bootloader ile fastboot flash recovery den flash ettir. "
+      ai_not: "zipin içindeki imajı adb reboot bootloader ile fastboot flash recovery den flash et. "
     }
   ],
    "Redmi Note 11 (spes/spesn)": [
     {
       rom: "TWRP (Android 13)",
-      android: "3.7",
+      android: "3.7.0",
       date: "-",
       type: "UNOFFICIAL",
-      url: "https://xiaomitools.com/download/redmi-note-11-spes-spesn-a13-twrp/"
+      url: "https://xiaomitools.com/download/redmi-note-11-spes-spesn-a13-twrp/",
+      ai_not: "bootloader açık olmalı"
     },
     {
       rom: "LineageOS 20",
       android: "13",
       date: "2023-05-13",
       type: "UNOFFICIAL",
-      url: "https://sourceforge.net/projects/lineageos-spes/files/Roms/lineage-20.0-20230513-GAPPS-spes.zip/download"
-    },
-    {
-      rom: "PixelOS",
-      android: "17",
-      date: "-",
-      type: "UNOFFICIAL",
-      url: "https://pixelos-xaga-worker.angxddeep.workers.dev/Spes/PixelOS_spes-17.0-20261029-0904.zip"
+      url: "https://sourceforge.net/projects/lineageos-spes/files/Roms/lineage-20.0-20230513-GAPPS-spes.zip/download",
+      ai_not: "bootloader açık olmalı"
     },
     {
       rom: "Evolution X 11.10",
@@ -3515,43 +3555,49 @@ const romData = {
       date: "-",
       type: "OFFICIAL",
       url: "https://cdn.evolution-x.org/spes/16/EvolutionX-16.0-20260807-spes-11.10-Official.zip/download",
+      ai_not: "bootloader açık olmalı"
     }
   ],
    "Redmi Note 8 ginkgo": [
     {
       rom: "LineageOS 24.0",
       android: "17",
-      date: "2026-11-11",
+      date: "2026-12-16",
       type: "OFFICIAL",
-      url: "https://mirrorbits.lineageos.org/full/ginkgo/20261111/lineage-24.0-20261111-nightly-ginkgo-signed.zip"
+      url: "https://mirrorbits.lineageos.org/full/ginkgo/20261216/lineage-24.0-20261216-nightly-ginkgo-signed.zip",
+      ai_not: "bootloader açık olmalı"
     },
     {
       rom: "LineageOS 23.2",
       android: "16",
       date: "2026-07-22",
       type: "UNOFFICIAL",
-      url: "https://b4.timschumi.net/lineage-archive/lineage-23.2-20260722-nightly-ginkgo-signed.zip"
+      url: "https://b4.timschumi.net/lineage-archive/lineage-23.2-20260722-nightly-ginkgo-signed.zip",
+      ai_not: "bootloader açık olmalı"
     },
     {
       rom: "LineageOS 22.2",
       android: "15",
       date: "2025-10-08",
       type: "UNOFFICIAL",
-      url: "https://b4.timschumi.net/lineage-archive/lineage-22.2-20251008-nightly-ginkgo-signed.zip"
+      url: "https://b4.timschumi.net/lineage-archive/lineage-22.2-20251008-nightly-ginkgo-signed.zip",
+      ai_not: "bootloader açık olmalı"
     },
     {
       rom: "LineageOS 21",
       android: "14",
       date: "2024-03-27",
       type: "UNOFFICIAL",
-      url: "https://www.mediafire.com/file/mh4zh8mra73e1u4/lineage-21.0-20240327-UNOFFICIAL-ginkgo.zip/file"
+      url: "https://www.mediafire.com/file/mh4zh8mra73e1u4/lineage-21.0-20240327-UNOFFICIAL-ginkgo.zip/file",
+      ai_not: "bootloader açık olmalı"
     },
     {
       rom: "LineageOS 20",
       android: "13",
       date: "2023-12-15",
       type: "UNOFFICIAL",
-      url: "https://www.mediafire.com/file/54isv9h435si0i1/lineage-20.0-20231215-UNOFFICIAL-ginkgo.zip/file"
+      url: "https://www.mediafire.com/file/54isv9h435si0i1/lineage-20.0-20231215-UNOFFICIAL-ginkgo.zip/file",
+      ai_not: "bootloader açık olmalı"
     },
     {
       rom: "Evolution X 12.3",
@@ -3559,20 +3605,23 @@ const romData = {
       date: "2026-11-02",
       type: "UNOFFICIAL",
       url: "https://drive.google.com/file/d/1rrWzKz1TxNiWzN1C2E42xKucnqx_JZB8/view",
+      ai_not: "bootloader açık olmalı"
     },
     {
       rom: "PixelOS",
       android: "17",
       date: "2026-09-18",
       type: "OFFICIAL",
-      url: "https://download.pixelos.net/seventeen/ginkgo/PixelOS_ginkgo-17.0-20260918-1135.zip"
+      url: "https://download.pixelos.net/seventeen/ginkgo/PixelOS_ginkgo-17.0-20260918-1135.zip",
+      ai_not: "bootloader açık olmalı"
     },
     {
       rom: "Project Infinity X",
       android: "17",
       date: "2026-10-20",
       type: "OFFICIAL",
-      url: "https://mirror.tejas101k.workers.dev/0:/Project_Infinity-X-4.1-ginkgo-20.10.2026-GAPPS-OFFICIAL.zip"
+      url: "https://mirror.tejas101k.workers.dev/0:/Project_Infinity-X-4.1-ginkgo-20.10.2026-GAPPS-OFFICIAL.zip",
+      ai_not: "bootloader açık olmalı"
     },
     {
       rom: "Orangefox Recovery",
@@ -3580,21 +3629,23 @@ const romData = {
       date: "-",
       type: "OFFICIAL",
       url: "https://www.mediafire.com/file/athdzdwttheltsy/orangefox-ginkgo-stable.img/file",
-      ai_not: "stabil"
+      ai_not: "stabil, bootloader açık olmalı"
     },
     {
       rom: "TWRP",
       android: "3.7.1_12",
       date: "-",
       type: "UNOFFICIAL",
-      url: "https://www.mediafire.com/file/0twt22o8oa21d3d/TWRP-Unified-Ginkgo.zip/file"
+      url: "https://www.mediafire.com/file/0twt22o8oa21d3d/TWRP-Unified-Ginkgo.zip/file",
+      ai_not: "bootloader açık olmalı"
     },
     {
       rom: "TWRP",
       android: "3.7.0-9-0",
       date: "-",
       type: "UNOFFICIAL",
-      url: "https://www.mediafire.com/file/dxtmw9b41n1c2ec/twrp-3.7.0_12-0-ginkgo.zip/file"
+      url: "https://www.mediafire.com/file/dxtmw9b41n1c2ec/twrp-3.7.0_12-0-ginkgo.zip/file",
+      ai_not: "bootloader açık olmalı"
     }
   ],
 
@@ -3645,4 +3696,6 @@ const romData = {
     },
   ],
 };
+
+// sitede Tools yerinin içindeki klasörde Samsung kısmında odin bulunmaktadır.
 
