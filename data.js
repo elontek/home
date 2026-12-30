@@ -133,7 +133,7 @@ const romData = {
       ai_not: "ideal"
     },
   ],
-   "Samsung S2 (i9100)": [
+   "Samsung S2 (i9100)": [ 
     {
       rom: "Cyanogenmod 9",
       android: "4.0",
@@ -195,48 +195,54 @@ const romData = {
       android: "9",
       date: "2019-12-20",
       type: "UNOFFICIAL",
-      url: "https://www.mediafire.com/file/5hyy8hx5vxw3t7p/lineage-16.0-20191220-UNOFFICIAL-i9100.zip/file"
+      url: "https://www.mediafire.com/file/5hyy8hx5vxw3t7p/lineage-16.0-20191220-UNOFFICIAL-i9100.zip/file",
+      ai_not: "lineage 15.1+ için uygun .pit flash elimesi gereklidir!"
     },
     {
       rom: "LineageOS 17.1",
       android: "10",
       date: "2021-03-01",
       type: "UNOFFICIAL",
-      url: "https://www.mediafire.com/file/jt8gpmo8do4ll64/lineage-17.1-20210301-UNOFFICIAL-i9100.zip/file"
+      url: "https://www.mediafire.com/file/jt8gpmo8do4ll64/lineage-17.1-20210301-UNOFFICIAL-i9100.zip/file",
+      ai_not: "lineage 15.1+ için uygun .pit flash elimesi gereklidir!"
+
     },
     {
       rom: "LineageOS 18.1",
       android: "11",
       date: "2022-02-26",
       type: "UNOFFICIAL",
-      url: "https://www.mediafire.com/file/wm284tuxr7q97bv/lineage-18.1-20220226-UNOFFICIAL-i9100.zip/file"
+      url: "https://www.mediafire.com/file/wm284tuxr7q97bv/lineage-18.1-20220226-UNOFFICIAL-i9100.zip/file",
+      ai_not: "lineage 15.1+ için uygun .pit flash elimesi gereklidir!"
     },
     {
       rom: "LineageOS 20",
       android: "13",
       date: "-",
       type: "UNOFFICIAL",
-      url: "https://mega.nz/file/7AxAXIwK#L184KpvOykD-tzgLbEhz3f3OhpudfxqteKvJ74Vg83s"
+      url: "https://mega.nz/file/7AxAXIwK#L184KpvOykD-tzgLbEhz3f3OhpudfxqteKvJ74Vg83s",
+      ai_not: "lineage 15.1+ için uygun .pit flash elimesi gereklidir!"
     },
     {
       rom: "LineageOS 23.2",
       android: "16",
       date: "-",
       type: "UNOFFICIAL",
-      url: "https://drive.google.com/file/d/1PD06ycSz2jnkzD9ZRzSeChBc_Vex00Cg/view"
+      url: "https://drive.google.com/file/d/1PD06ycSz2jnkzD9ZRzSeChBc_Vex00Cg/view",
+      ai_not: "lineage 15.1+ için uygun .pit flash elimesi gereklidir! + LineageOS 24.0 daha iyi bir şeçim."
     },
     {
       rom: "LineageOS 24.0",
       android: "17",
-      date: "2026-12-09",
+      date: "2026-12-30",
       type: "UNOFFICIAL",
-      url: "https://github.com/rINanDO/galaxys2-patches/releases/download/lineage-24.0-20261214/lineage-24.0-20261214-UNOFFICIAL-i9100.zip",
-      ai_not: "Sık güncellenen bir ROM'dur. https://github.com/rINanDO/galaxys2-patches/releases/ bu linkte yeni buildler olabilir."
+      url: "https://github.com/rINanDO/galaxys2-patches/releases/download/lineage-24.0-20261230/lineage-24.0-20261230-UNOFFICIAL-i9100.zip",
+      ai_not: "Sık güncellenen bir ROM'dur."
       
     },
     {
       rom: "TWRP's",
-      android: "2.8-3.6.1...",
+      android: "-",
       date: "-",
       type: "UNOFFICIAL",
       url: "https://app.mediafire.com/folder/08sb6fn9smlj0",
@@ -391,10 +397,9 @@ const romData = {
     {
       rom: "LineageOS 21",
       android: "14",
-      date: "2024-10-29",
+      date: "2026-12-20",
       type: "UNOFFICIAL",
-      url: "https://www.mediafire.com/file/bpmgudoj6b024fq/21.0-20241029-HTML6405-i9300.zip/file",
-      ai_not: "stabil değil!"
+      url: "https://github.com/html6405/android_device_samsung_i9300/releases/download/21.0-20261220-i9300/21.0-20261220-HTML6405-i9300.zip",
     },
     {
       rom: "chrono_kernel",
@@ -2531,7 +2536,7 @@ const romData = {
       url: "https://www.mediafire.com/file/dii7terdcsu81l7/TWRP-3.6.1_9-grandpplte-20220313.tar/file"
     }
   ],
-    "Samsung J5 2015 (j5lte)": [
+    "Samsung J5 2015 (J500F) (j5lte)": [
     {
       rom: "LineageOS 18.1",
       android: "11",
@@ -2554,6 +2559,52 @@ const romData = {
       url: "https://eu.dl.twrp.me/j5lte/twrp-3.6.1_9-0-j5lte.img.tar.html"
     }
   ],
+     "Samsung J5 2017 (J530F) (j5y17lte)": [
+    {
+      rom: "LineageOS 22.2",
+      android: "15",
+      date: "2026-11-24",
+      type: "UNOFFICIAL",
+      url: "https://github.com/Exynos7870-labs/lineage_release/releases/download/j5y17lte-22_R2/lineage-22.2-20261124-UNOFFICIAL-j5y17lte.zip"
+    },
+    {
+      rom: "TWRP",
+      android: "3.7.1_12",
+      date: "-",
+      type: "UNOFFICIAL",
+      url: "https://github.com/Exynos7870-Revived-Beta/Releases/releases/download/twrp-3.7.1-12.0-20261226/twrp-3.7.1_12-0_j5y17lte.tar"
+    }
+  ],
+    "Samsung J2 2015 (SM-J200F) (j2lte)": [
+    {
+      rom: "LineageOS 19.1",
+      android: "12",
+      date: "2026-10-02",
+      type: "UNOFFICIAL",
+      url: "https://github.com/lavenly/ota/releases/download/exynos3475-r1/19.1-20261002-lavenly-j2lte.zip"
+    },
+    {
+      rom: "LineageOS 18.1",
+      android: "11",
+      date: "2026-10-02",
+      type: "UNOFFICIAL",
+      url: "https://github.com/lavenly/ota/releases/download/exynos3475-r1/18.1-20261002-lavenly-j2lte.zip"
+    },
+    {
+      rom: "LineageOS 17.1",
+      android: "10",
+      date: "2026-10-02",
+      type: "UNOFFICIAL",
+      url: "https://github.com/lavenly/ota/releases/download/exynos3475-r1/17.1-20261002-lavenly-j2lte.zip"
+    },
+    {
+      rom: "TWRP",
+      android: "3.7.0_9-0",
+      date: "-",
+      type: "UNOFFICIAL",
+      url: "https://github.com/samsungexynos3475/recovery_device_samsung_j2lte/releases/download/twrp-9.0_20260825/twrp-3.7.0_9-lavenly-j2lte.tar"
+    }
+  ],
    "Samsung J5 2016 (j5xnlte)": [
     {
       rom: "TWRP",
@@ -2571,13 +2622,13 @@ const romData = {
     }
   ],
 
-   "Samsung J7 2015 (j7elte)": [
+   "Samsung J7 2015 (j7elte) (j7e3g)": [
     {
       rom: "LineageOS 18.1",
       android: "11",
-      date: "2023-06-23",
+      date: "-",
       type: "UNOFFICIAL",
-      url: "https://github.com/batuhantrkgl/Releases/releases/tag/LineageOS-18.1-30072025-j7elte"
+      url: "https://github.com/batuhantrkgl/Releases/releases/download/LineageOS-18.1-30072025-j7elte/lineage-rev-18.1-20250730-UNOFFICIAL-j7elte.zip"
     },
     {
       rom: "LineageOS 20",
@@ -2588,7 +2639,7 @@ const romData = {
     },
     {
       rom: "TWRP",
-      android: "3.6.1_9-0",
+      android: "3.6.2_9-0",
       date: "-",
       type: "OFFICIAL",
       url: "https://www.mediafire.com/file/672oy2oq4o5ow9q/twrp-3.6.2_9-0-j7elte.img.tar/file",
@@ -2629,13 +2680,28 @@ const romData = {
     }
   ],
    "Samsung J7 2016 (j7xelte) (Exynos)": [
+     {
+      rom: "TWRP",
+      android: "3.7.1",
+      date: "-",
+      type: "UNOFFICIAL",
+      url: "https://github.com/Exynos7870-Revived-Beta/Releases/releases/download/twrp-3.7.1-12.0-20261226/twrp-3.7.1_12-0_j7xelte.tar",
+      ai_not:"bootloader açmalı"
+    },
     {
       rom: "TWRP",
-      android: "3.7",
+      android: "3.2.1-0",
       date: "-",
       type: "OFFICIAL",
       url: "https://eu.dl.twrp.me/j7xelte/twrp-3.2.1-0-j7xelte.img.tar.html",
       ai_not:"bootloader açmalı"
+    },
+    {
+      rom: "LineageOS 20",
+      android: "13",
+      date: "-",
+      type: "UNOFFICIAL, repartitioner gereklidir",
+      url: "https://github.com/gonicdroid/android_manifest/releases/download/LOS20.0-20261228/lineage-20.0-20261228-UNOFFICIAL-j7xelte-signed.zip"
     },
     {
       rom: "LineageOS 15.1",
@@ -2644,17 +2710,62 @@ const romData = {
       type: "UNOFFICIAL",
       url: "https://androidfilehost.com/?fid=818222786056041545"
     },
+    {
+      rom: "Repartitioner",
+      android: "13",
+      date: "-",
+      type: "LineageOS 20 kurmadan önce kurulmalıdır.",
+      url: "https://github.com/gonicdroid/android_manifest/releases/download/LOS20.0-20261228/Repart_arm32_aosp10_gonic_20261219.zip"
+    },
+  ],
+     "Samsung J7 Core (J701F) (j7velte)": [
+     {
+      rom: "TWRP",
+      android: "3.7.1",
+      date: "-",
+      type: "UNOFFICIAL",
+      url: "https://github.com/Exynos7870-Revived-Beta/Releases/releases/download/twrp-3.7.1-12.0-20261226/twrp-3.7.1_12-0_j7velte.tar",
+      ai_not:"bootloader açmalı"
+    },
+    {
+      rom: "LineageOS 20",
+      android: "13",
+      date: "-",
+      type: "UNOFFICIAL, repartitioner gereklidir",
+      url: "https://github.com/gonicdroid/android_manifest/releases/download/LOS20.0-20261228/lineage-20.0-20261228-UNOFFICIAL-j7velte-signed.zip"
+    },
+    {
+      rom: "Repartitioner",
+      android: "13",
+      date: "-",
+      type: "LineageOS 20 kurmadan önce kurulmalıdır.",
+      url: "https://github.com/gonicdroid/android_manifest/releases/download/LOS20.0-20261228/Repart_arm32_aosp10_gonic_20261219.zip"
+    },
   ],
    "Samsung J7 Prime (on7xelte) (G610F)": [
-     {
-      rom: "Lineage 19.1",
+    {
+      rom: "LineageOS 20",
+      android: "13",
+      date: "2026-02-15",
+      type: "UNOFFICIAL, repartitioner gereklidir",
+      url: "https://github.com/gonicdroid/android_manifest/releases/download/LOS20.0-20261228/lineage-20.0-20261228-UNOFFICIAL-on7xelte-signed.zip"
+    },
+    {
+      rom: "Repartitioner",
+      android: "13",
+      date: "-",
+      type: "LineageOS 20 kurmadan önce kurulmalıdır.",
+      url: "https://github.com/gonicdroid/android_manifest/releases/download/LOS20.0-20261228/Repart_arm32_aosp10_gonic_20261219.zip"
+    },
+    {
+      rom: "LineageOS 19.1",
       android: "12",
       date: "2026-02-15",
       type: "UNOFFICIAL",
       url: "https://mega.nz/file/180WjKiC#Mo5VaNLcf9Ze6yckhw_sVg8FTkS8MlLKfS9jsWd-XJo"
     },
     {
-      rom: "Lineage 18.1",
+      rom: "LineageOS 18.1",
       android: "11",
       date: "2024-05-08",
       type: "UNOFFICIAL",
@@ -2670,17 +2781,9 @@ const romData = {
     {
       rom: "TWRP",
       android: "3.7.1",
-      date: "2024-05-08",
-      type: ".img (recovery update), UNOFFICIAL",
-      url: "https://www.mediafire.com/file/ijv5vkam65pvgxg/TWRP-3.7.1-on7xelte.img/file",
-      ai_not:"bootloader açmalı"
-    },
-    {
-      rom: "TWRP",
-      android: "3.7.0",
-      date: "-",
-      type: ".img (recovery update), UNOFFICIAL",
-      url: "https://drive.google.com/file/d/1PMTxt4niIyqYISXucG6lL36DcGkJrveP/view?usp=drive_link",
+      date: "2026-12-26",
+      type: "UNOFFICIAL",
+      url: "https://github.com/Exynos7870-Revived-Beta/Releases/releases/download/twrp-3.7.1-12.0-20261226/twrp-3.7.1_12-0_on7xelte.tar",
       ai_not:"bootloader açmalı"
     },
     {
@@ -2690,23 +2793,7 @@ const romData = {
       type: "(.tar) UNOFFICIAL",
       url: "https://www.mediafire.com/file/atdhv4npw7jkgxk/twrp-3.6.0_9-on7xelte.tar/file",
       ai_not:"bootloader açmalı"
-    },
-    {
-      rom: "TWRP",
-      android: "3.3.0",
-      date: "-",
-      type: ".tar (odin3) UNOFFICIAL",
-      url: "https://www.mediafire.com/file/2o4sstezla9vo0u/TWRP-3.3.0-Galaxy-J7-Prime.tar/file",
-      ai_not:"bootloader açmalı"
-    },
-    {
-      rom: "TWRP",
-      android: "3.2.1",
-      date: "-",
-      type: ".tar (odin3) UNOFFICIAL",
-      url: "https://www.mediafire.com/file/1wu9j5febmb7dct/TWRP-3.2.1-For-Galaxy-J7-Prime.tar/file",
-      ai_not:"bootloader açmalı"
-    },
+    }
   ],
 
   "Samsung Trend Plus (kylepro)": [
@@ -2751,13 +2838,6 @@ const romData = {
       url: "https://github.com/DeadSquirrel01/sailfishos-a5ultexx-releases/releases/download/20190707/lineage-14.1-20190708-UNOFFICIAL-a5ultexx.zip"
     },
     {
-      rom: "LineageOS 15.1",
-      android: "8.1",
-      date: "-",
-      type: "UNOFFICIAL",
-      url: "https://github.com/DeadSquirrel01/lineage-15_a5_releases/releases/download/20180210/lineage-15.1-20180210-UNOFFICIAL-a5ultexx.zip"
-    },
-    {
       rom: "LineageOS 16.0",
       android: "9",
       date: "-",
@@ -2783,7 +2863,8 @@ const romData = {
       android:"3.7.0_9-0",
       date:"-",
       type:"UNOFFICIAL",
-      url:"https://www.mediafire.com/file/cnb3ohdzwc8jugy/twrp-3.7.0_9-0-a5ultexx.tar/file"
+      url:"https://www.mediafire.com/file/cnb3ohdzwc8jugy/twrp-3.7.0_9-0-a5ultexx.tar/file",
+      ai_not: "MTP çalışmıyor bir sd kart ile yada adb push ile cihaza dosyaları aktarmalı yada stock romdakyen aktarmalıdır."
     }
   ],
     "Samsung A7 2016 (Exynos) (A710F)": [
@@ -2827,6 +2908,23 @@ const romData = {
       ai_not: "bootloader açmalı"
     }
   ],
+  "Samsung A3 2017 (a3y17lte) (Exynos)": [
+    {
+      rom: "LineageOS 24.0",
+      android: "17",
+      date: "2026-12-27",
+      type: "UNOFFICIAL",
+      url: "https://github.com/Exynos7870-labs/lineage_release/releases/download/a3y17lte-24_R1/lineage-24.0-20261227-UNOFFICIAL-a3y17lte.zip"
+    },
+    {
+      rom: "TWRP",
+      android: "3.7.1_12",
+      date: "-",
+      type: "UNOFFICIAL",
+      url: "https://github.com/samsungexynos7870/android_device_samsung_a3y17lte/releases/download/3.7.1_12-0-20261223/recovery.img.tar",
+      ai_not: "Bootloader açmalı"
+    }
+  ],
     "Samsung A50": [
     {
       rom: "LineageOS 20",
@@ -2858,7 +2956,7 @@ const romData = {
       android: "17",
       date: "-",
       type: "OFFICIAL",
-      url: "https://mirrorbits.lineageos.org/full/a21s/20261215/lineage-24.0-20261215-nightly-a21s-signed.zip"
+      url: "https://mirrorbits.lineageos.org/full/a21s/20261229/lineage-24.0-20261229-nightly-a21s-signed.zip"
     },
   ],
 
@@ -3562,9 +3660,9 @@ const romData = {
     {
       rom: "LineageOS 24.0",
       android: "17",
-      date: "2026-12-16",
+      date: "-",
       type: "OFFICIAL",
-      url: "https://mirrorbits.lineageos.org/full/ginkgo/20261216/lineage-24.0-20261216-nightly-ginkgo-signed.zip",
+      url: "https://mirrorbits.lineageos.org/full/ginkgo/20261230/lineage-24.0-20261230-nightly-ginkgo-signed.zip",
       ai_not: "bootloader açık olmalı"
     },
     {
